@@ -1,0 +1,373 @@
+:root{
+    --white: white;
+    --yellow: rgb(235, 220, 14);
+    --violet: rgb(27, 21, 64);
+    --violetb: rgb(20, 9 ,37);
+    --black: black;
+}
+
+a{
+    text-decoration: none;
+}
+
+h1, .h1{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 3vw;
+    color: var(--white);
+}
+
+h2, .h2{
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    color: var(--white);
+    font-size: 2vw;
+}
+
+h3, .h3{
+    font-family: "Raleway", sans-serif;
+    font-weight: 300;
+    font-size: 1.2vw;
+    color: var(--white);
+}
+
+h4, .h4{
+    font-family: "Raleway", sans-serif;
+    font-weight: 200;
+    font-size: 0.9vw;
+    color: var(--white);
+}
+
+p{
+    color: var(--white);
+}
+
+/* Header - sfondo */
+.row00-custom {
+    background-image: url("./MEDIA/bg-1.1.png");
+    aspect-ratio: 2.08;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* Header - col 1 */
+.img00-logo{
+    width: 9vw;
+}
+
+.icon-calendar{
+    width: 3vw;
+}
+
+.text-webinar{
+    padding: 8% 0% 0% 0%;
+}
+
+.text-sub{
+    margin: 0%;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 1.2vw;
+}
+
+.box-calendar{
+    padding: 8% 0% 0% 0%;
+}
+
+.box-calendar-text{
+    margin: 0%;
+    padding: 0% 0% 0% 5%;
+}
+
+.text-date, .text-hour{
+    margin: 0%;
+}
+
+.button-iscriviti{
+    margin: 10% 0% 0% 0%;
+    background: none;
+    border-style: solid;
+    border-width: 1px;
+    border-color: var(--yellow) ;
+    height: 1.7vh;
+    width: 20vw;
+    font-size: 0.5vh;
+    color: var(--yellow);
+    padding: 0%;
+}
+
+.button-iscriviti:hover{
+    border-color: var(--white);
+    color: var(--white);
+    border-style: solid;
+}
+
+@media (min-width: 768px) {
+    .button-iscriviti{
+    height: 2vh;
+    font-size: 0.9vw;
+}
+}
+
+@media (min-width: 1025px) {
+    .button-iscriviti{
+    height: 4vh;
+    width: 12vw;
+    font-size: 0.6vw;
+}
+}
+
+/* Header - col 2 */
+.img00-gamearcade-col{
+    height: 100%;
+}
+
+.img00-gamearcade{
+    height: 70%;
+}
+
+/* Section01 */
+.row01-custom{
+    background-color: var(--violet) ;
+}
+
+/* Section01 - col1 */
+.img01-console{
+    padding: 20% 0% 20% 0%;
+    width: 50vw;
+}
+
+/* Section01 - col02 */
+.title01-custom{
+    font-family: "Raleway", sans-serif;
+    font-weight: 500;
+    font-size: 2vw;
+    margin: 15% 0% 5% 5%;
+}
+
+.text01-custom{
+    font-family: "Raleway", sans-serif;
+    font-weight: 100;
+    font-size: 1vw;
+    margin: 0% 0% 15% 5%;
+}
+
+/* Section02 */
+.row02-custom{
+    background-image: url("./MEDIA/bg-2.jpg");
+    aspect-ratio: 2.08;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+/* Section02 - box */
+.box-form-titolo{
+    width: 32vw;
+    height: 85%;
+    background-color: var(--violet);
+    position: absolute;
+    bottom: -7%;
+    padding: 3% 2% 3% 2%;
+}
+
+/* Section02 - titolo */
+.form-title{
+    font-family: "Raleway", sans-serif;
+    font-weight: 700;
+    font-size: 2vw;
+    line-height: 1.2;
+    margin: 0% 0% 10% 0%;
+}
+
+/* Section02 - calendar */
+.box-calendar-form{
+    margin: 0% 0% 5% 0%;
+}
+
+.icon-calendar-form{
+    width: 4vw;
+    background-color: var(--yellow);
+    padding: 20%;
+}
+
+.text-date-form{
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 1.7vw;
+    margin: 0%;
+}
+
+.text-hour-form{
+    font-family: "Raleway", sans-serif;
+    font-weight: 300;
+    font-size: 1vw;
+    margin: 0%;
+}
+
+/* Section01 - info */
+.form-info-custom{
+    background: none;
+    border: none;
+    border-bottom: 1px solid;
+    border-color: violet;
+    color: var(--white);
+    height: 2vh;
+    font-size: 1vw;
+    padding: 0%;
+}
+
+.form-info-custom::placeholder {
+  color: var(--white);
+  opacity: 0.5;
+}
+
+.form-info-custom:hover{
+    color: var(--white);
+    background: none;
+}
+
+/* Section01 - check */
+.form-check-custom{
+    scale: 0.3;
+    padding: 0%;
+}
+
+.box-form-check-text{
+    padding: 0% 2% 0% 0%;
+    margin: 0%;
+}
+
+.form-check-text{
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-size: 0.8vw;
+    color: var(--white);
+}
+
+/* Section01 - submit */
+.form-submit-custom{
+    background-color: var(--yellow);
+    border-style: none;
+    height: 1.2vh;
+    width: 100%;
+    padding: 0%;
+}
+
+.form-submit-custom-text{
+    font-size: 0.4vh;
+    color: var(--violetb);
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    margin: 0%;
+}
+
+.form-submit-custom:hover{
+    background-color: var(--violetb);
+}
+
+.form-submit-custom-text:hover{
+    color: var(--yellow);
+}
+
+@media (min-width: 768px) {
+.form-submit-custom-text{
+    font-size: 0.7vh;
+}
+.form-submit-custom{
+    height: 2vh;
+}
+.form-check-custom{
+    scale: 0.6;
+}
+}
+
+@media (min-width: 1024px) {
+.form-submit-custom-text{
+    font-size: 2vh;
+}
+.form-submit-custom{
+    height: 5vh;
+}
+.form-check-custom{
+    scale: 1;
+}
+}
+
+/* Section03 */
+.row03-custom{
+    background-color: var(--violetb) ;
+}
+
+/* Section03 - col01 */
+.img03-logo{
+    padding: 35% 0% 35% 0%;
+    width: 30vw;
+}
+
+/* Section03 - col02 */
+.title03-custom{
+    font-family: "Raleway", sans-serif;
+    font-weight: 500;
+    font-size: 2vw;
+    margin: 15% 0% 2% 5%;
+    color: var(--yellow);
+}
+
+.text03-custom{
+    font-family: "Raleway", sans-serif;
+    font-weight: 100;
+    font-size: 1vw;
+    margin: 0% 0% 15% 5%;
+}
+
+/* Section04 */
+.row04-custom{
+    background-image: url("./MEDIA/bg-3.jpg");
+    aspect-ratio: 2.08;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+/* Section03 - col01 */
+.titoletto04-custom{
+    margin: 15% 0% 2% 5%;
+}
+.title04-custom{
+    font-family: "Raleway", sans-serif;
+    font-weight: 500;
+    font-size: 2vw;
+    margin: 5% 0% 2% 5%;
+    color: var(--yellow);
+}
+
+.text04-custom{
+    font-family: "Raleway", sans-serif;
+    font-weight: 100;
+    font-size: 1vw;
+    margin: 0% 0% 15% 5%;
+}
+
+/* Section03 - col02 */
+.img04-person{
+    padding: 20% 0% 20% 0%;
+    width: 22vw;
+}
+
+/* Footer */
+.footer-custom{
+    background-color: var(--black);
+    height: 5%;
+}
+
+.text-footer{
+    font-family: "Raleway", sans-serif;
+    font-weight: 400;
+    font-size: 1vw;
+    padding: 0%;
+    margin: 0%;
+}
